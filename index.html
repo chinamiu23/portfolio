@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chinami Ueno | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700&family=Bricolage+Grotesque:wght@500;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGATION: floating pill bar (inspired by the reference) -->
+<header class="navbar">
+  <a href="#home" class="logo">Chinami Ueno<span class="dot"></span></a>
+  <nav id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#resume">Résumé</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="theme-btn" id="themeToggle" aria-label="Toggle dark mode">🌙 Dark</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<!-- HOME -->
+<section id="home" class="hero">
+  <span class="sparkle s1">✦</span><span class="sparkle s2">✦</span>
+  <span class="sparkle s3">✦</span><span class="sparkle s4">✦</span>
+  <span class="sticker st1">🍒</span><span class="sticker st2">🎀</span>
+  <span class="sticker st3">🍓</span><span class="sticker st4">⭐</span>
+  <div class="hero-text reveal">
+    <div class="big-star" aria-hidden="true"></div>
+    <p class="hello">✦ Hello, my name is ✦</p>
+    <h1><span class="first">Chinami</span><span class="last">Ueno</span></h1>
+    <p>Computer Science student in Los Angeles aiming for a career in front-end web development. I build web projects with HTML, CSS, and JavaScript and publish them on GitHub.</p>
+    <div class="pills">
+      <a class="pill" href="#about">about me</a>
+      <a class="pill" href="#projects">my work</a>
+      <a class="pill" href="#contact">let's connect</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT ME -->
+<section id="about" class="section alt">
+  <h2 class="reveal">About Me</h2>
+  <div class="split">
+    <div class="photo tilt reveal"><img src="images/about.webp" alt="Chinami Ueno with her white dog on a yellow chair" width="900" height="1199"></div>
+    <div class="reveal">
+      <p>I am <strong>Chinami Ueno</strong>, a Computer Science student at Pacific States University in Los Angeles, working toward a career in technology.</p>
+      <p>I have loved making things on a computer since I was young. I taught myself video editing and design with Adobe (Premiere Pro, Photoshop, and Illustrator), and as a kid I even built homepages with HTML and CSS on my own. Coding and AI feel like the natural next step: I want to learn them so I can create something new. Today I am learning Python, HTML/CSS, and JavaScript.</p>
+      <p>I like to build things I would actually want to use. <strong>Wag &amp; Brew</strong> started because I have a dog of my own and imagined the kind of service I wished existed. I want to keep making useful tools and sites like that, and I am aiming for a career in front-end web development.</p>
+      <p>I have lived and studied in Los Angeles for five years, so I am comfortable working in English at a professional level. Japanese is my native language, and I can work in both.</p>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section">
+  <h2 class="reveal">Experience</h2><div class="bar"></div>
+  <div class="split">
+    <div class="reveal">
+      <h3>B.S. in Computer Science</h3>
+      <p class="role">Pacific States University – Los Angeles, CA</p>
+      <p class="date">Currently enrolled</p>
+      <ul>
+        <li>Learning Python, HTML/CSS, and JavaScript.</li>
+        <li>Building web projects and publishing them with GitHub and GitHub Pages: Wag &amp; Brew, Bloom, and this portfolio.</li>
+        <li>Using AI-assisted development to plan, build, and improve websites and web apps.</li>
+      </ul>
+
+      <h3 class="exp-next">Technical Skills</h3>
+      <div class="tags">
+        <span>Python</span><span>HTML/CSS</span><span>JavaScript</span><span>GitHub</span><span>AI-assisted development</span>
+        <span>Adobe Premiere Pro</span><span>Photoshop</span><span>Illustrator</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT I CAN DO -->
+<section id="services" class="section alt">
+  <h2 class="reveal">What I Can Do</h2>
+  <div class="skills-grid">
+    <div class="skill reveal">
+      <h3>Front-End Web Development</h3>
+      <p>I build clean, responsive pages with HTML, CSS, and JavaScript, from layout and styling to interactive features like project filters and dark-mode toggles.</p>
+    </div>
+    <div class="skill reveal">
+      <h3>Responsive Design</h3>
+      <p>I design sites to work on both desktop and mobile, so menus, buttons, and text stay easy to use on any screen.</p>
+    </div>
+    <div class="skill reveal">
+      <h3>Publishing with GitHub</h3>
+      <p>I publish my projects with GitHub and GitHub Pages, so anyone can open them with a link and review the source code.</p>
+    </div>
+    <div class="skill reveal">
+      <h3>AI-Assisted Development</h3>
+      <p>I use AI tools to plan, build, and improve my projects, and I keep working on understanding every part of the code I use.</p>
+    </div>
+    <div class="skill reveal">
+      <h3>Bilingual Communication</h3>
+      <p>After five years of living and studying in Los Angeles, I can work comfortably in English. Japanese is my native language.</p>
+    </div>
+    <div class="skill reveal">
+      <h3>Video Editing &amp; Design</h3>
+      <p>I am self-taught in Adobe Premiere Pro, Photoshop, and Illustrator, which helps me bring a designer's eye to the sites I build.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <h2 class="reveal">Projects</h2><div class="bar"></div>
+  <article class="card reveal">
+    <a class="shot" href="https://chinamiu23.github.io/wag-and-brew/" target="_blank" rel="noopener" aria-label="Open the Wag &amp; Brew live demo">
+      <img src="images/wag-and-brew.webp" width="1400" height="608" loading="lazy" alt="Screenshot of the Wag &amp; Brew home page: a dog cafe and grooming website with a headline, opening hours, two buttons, and a photo of a poodle">
+    </a>
+    <h3>Wag &amp; Brew</h3>
+    <p class="role">Dog cafe &amp; grooming website (sample site)</p>
+    <p><strong>What it does:</strong> A one-page website for a dog cafe and grooming salon in Los Angeles. It shows services and prices, a day-at-the-cafe guide, customer reviews, visit information, and a contact form.</p>
+    <p><strong>My contribution:</strong> Planned the sections and content, designed the layout to work on desktop and mobile, built it with AI assistance, and published it on GitHub Pages.</p>
+    <p><strong>Tools and concepts:</strong></p>
+    <div class="tags"><span>HTML</span><span>CSS</span><span>Responsive design</span><span>AI-assisted development</span><span>GitHub Pages</span></div>
+    <a class="btn" href="https://chinamiu23.github.io/wag-and-brew/" target="_blank" rel="noopener">Live Demo</a>
+    <a class="btn ghost" href="https://github.com/chinamiu23/wag-and-brew" target="_blank" rel="noopener">View Repository</a>
+  </article>
+
+  <article class="card reveal">
+    <a class="shot" href="https://chinamiu23.github.io/Bloom/" target="_blank" rel="noopener" aria-label="Open the Bloom live demo">
+      <img src="images/bloom.webp" width="1400" height="621" loading="lazy" alt="Screenshot of the Bloom home page: a pink study, habit and goal app with the headline Make space for the person you're becoming and a sample preview card">
+    </a>
+    <h3>Bloom</h3>
+    <p class="role">Study, habit and goal management app</p>
+    <p><strong>What it does:</strong> A gentle workspace where you can manage tasks, habits, study sessions, and personal goals in one place.</p>
+    <p><strong>My contribution:</strong> Combined tasks, habits, study sessions, and goals into one simple interface, built it with AI assistance, and published it on GitHub Pages.</p>
+    <p><strong>Tools and concepts:</strong></p>
+    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Supabase (PostgreSQL)</span><span>AI-assisted development</span><span>GitHub Pages</span></div>
+    <a class="btn" href="https://chinamiu23.github.io/Bloom/" target="_blank" rel="noopener">Live Demo</a>
+    <a class="btn ghost" href="https://github.com/chinamiu23/Bloom" target="_blank" rel="noopener">View Repository</a>
+  </article>
+
+  <article class="card reveal">
+    <h3>Personal Portfolio Website</h3>
+    <p class="role">This site: a responsive, pink-themed portfolio</p>
+    <p><strong>What it does:</strong> Introduces me, showcases my projects, and links to my résumé and contact information. It works on desktop and mobile and has a dark-mode toggle.</p>
+    <p><strong>My contribution:</strong> Planned the design and content, built it with AI assistance, and published it on GitHub Pages. JavaScript features include a dark-mode toggle that remembers the visitor's choice, a mobile menu, and scroll animations.</p>
+    <p><strong>Tools and concepts:</strong></p>
+    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Functions and conditionals</span><span>Responsive design</span><span>localStorage</span><span>GitHub Pages</span></div>
+    <a class="btn" href="https://chinamiu23.github.io/portfolio/" target="_blank" rel="noopener">Live Site</a>
+    <a class="btn ghost" href="https://github.com/chinamiu23/portfolio" target="_blank" rel="noopener">View Repository</a>
+  </article>
+</section>
+
+<!-- RÉSUMÉ -->
+<section id="resume" class="section alt center">
+  <h2 class="reveal">Résumé</h2><div class="bar"></div>
+  <p class="reveal">Want the full picture? Take a look at my résumé.</p>
+  <a class="btn reveal" href="https://docs.google.com/document/d/e/2PACX-1vTtKX_v6hL-8J7Eaz7gbVZJfWoIUHcD9Aj9orCHADYTfry45pKHeT3UX1JT_Pxh5XBKuNZXzvV4vgKM/pub" target="_blank" rel="noopener">View My Résumé</a>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section center">
+  <h2 class="reveal">Contact</h2><div class="bar"></div>
+  <p class="big-line reveal">let's connect<br>and make something ✦</p>
+  <div class="reveal">
+    <a class="pill" href="mailto:chinamiu23@gmail.com">chinamiu23@gmail.com</a>
+    <a class="pill" href="https://www.instagram.com/chiinamiiu/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+  <span class="sticker st5">💌</span>
+</section>
+
+<footer>© 2026 Chinami Ueno</footer>
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
